@@ -6,6 +6,10 @@ All notable changes to [@camunda/zeebe-element-templates-json-schema](https://gi
 
 ___Note:__ Yet to be released changes appear here._
 
+## 0.47.0
+
+* `FEAT`: add `updatePaths` ([#270](https://github.com/camunda/element-templates-json-schema/pull/270))
+
 ## 0.46.0
 
 * `FEAT`: allow `zeebe:agentDefinition` binding on `bpmn:ServiceTask` and `bpmn:AdHocSubProcess` ([#265](https://github.com/camunda/element-templates-json-schema/pull/265))
