@@ -807,7 +807,7 @@ describe('validation', function() {
 
       it('update-paths/invalid-migration-path-before-version');
 
-      it('update-paths/invalid-update-path-missing-before-version');
+      it('update-paths/invalid-path-missing-identifier');
 
       it('update-paths/invalid-update-path-message');
 
@@ -816,6 +816,8 @@ describe('validation', function() {
       it('update-paths/invalid-hint-binding-missing-name');
 
       it('update-paths/invalid-hint-binding-missing-key');
+
+      it('update-paths/invalid-hint-values-type');
 
     });
 

@@ -73,7 +73,14 @@
         "values": {
           "$id": "#/updatePaths/path/hint/values",
           "type": "object",
-          "description": "Maps values, for example `{ \"GET\": \"get\" }`. Use `*` to map any other value; empty values are not moved."
+          "description": "Maps values, for example `{ \"GET\": \"get\" }`. Use `*` to map any other value; empty values are not moved.",
+          "additionalProperties": {
+            "type": [
+              "string",
+              "number",
+              "boolean"
+            ]
+          }
         }
       }
     },
