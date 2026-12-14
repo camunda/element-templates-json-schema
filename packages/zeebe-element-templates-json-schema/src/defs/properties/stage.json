@@ -1,0 +1,44 @@
+{
+  "if": {
+    "properties": {
+      "binding": {
+        "properties": {
+          "type": {
+            "const": "zeebe:stage"
+          },
+          "property": {
+            "const": "alternative"
+          }
+        },
+        "required": [
+          "type",
+          "property"
+        ]
+      }
+    },
+    "required": [
+      "binding"
+    ]
+  },
+  "then": {
+    "required": [
+      "type"
+    ],
+    "properties": {
+      "type": {
+        "enum": [
+          "Hidden",
+          "Boolean"
+        ]
+      },
+      "value": {
+        "type": "boolean"
+      }
+    },
+    "not": {
+      "required": [
+        "feel"
+      ]
+    }
+  }
+}

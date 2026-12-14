@@ -63,7 +63,9 @@ export const errors = [
               'bpmn:TimerEventDefinition#property',
               'bpmn:ConditionalEventDefinition#property',
               'bpmn:ConditionalEventDefinition#zeebe:conditionalFilter#property',
-              'zeebe:agentDefinition'
+              'zeebe:agentDefinition',
+              'zeebe:case',
+              'zeebe:stage'
             ]
           },
           message: 'should be equal to one of the allowed values',
