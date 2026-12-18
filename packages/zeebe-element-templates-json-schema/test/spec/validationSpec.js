@@ -849,6 +849,42 @@ describe('validation', function() {
   });
 
 
+  describe('zeebe:case', function() {
+
+    it('case/invalid-element-type');
+
+    it('case/invalid-feel');
+
+    it('case/invalid-input-type');
+
+    it('case/invalid-property');
+
+    it('case/valid');
+
+    it('case/valid-hidden');
+
+  });
+
+
+  describe('zeebe:stage', function() {
+
+    it('stage/invalid-element-type');
+
+    it('stage/invalid-feel');
+
+    it('stage/invalid-input-type');
+
+    it('stage/invalid-property');
+
+    it('stage/invalid-value');
+
+    it('stage/valid');
+
+    it('stage/valid-ad-hoc');
+
+  });
+
+
   describe('zeebe:priorityDefinition', function() {
 
     it('priority-definition/invalid-element-type');

@@ -1,0 +1,43 @@
+{
+  "if": {
+    "properties": {
+      "binding": {
+        "properties": {
+          "type": {
+            "const": "zeebe:case"
+          },
+          "property": {
+            "const": "title"
+          }
+        },
+        "required": [
+          "type",
+          "property"
+        ]
+      }
+    },
+    "required": [
+      "binding"
+    ]
+  },
+  "then": {
+    "required": [
+      "type"
+    ],
+    "properties": {
+      "type": {
+        "enum": [
+          "Hidden",
+          "String",
+          "Text",
+          "Dropdown"
+        ]
+      }
+    },
+    "not": {
+      "required": [
+        "feel"
+      ]
+    }
+  }
+}

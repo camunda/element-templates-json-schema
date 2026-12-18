@@ -67,7 +67,9 @@
                     "zeebe:jobPriorityDefinition",
                     "zeebe:adHoc",
                     "zeebe:taskSchedule",
-                    "zeebe:agentDefinition"
+                    "zeebe:agentDefinition",
+                    "zeebe:case",
+                    "zeebe:stage"
                   ]
                 }
               },
@@ -902,6 +904,12 @@
       },
       {
         "$ref": "./properties/agentDefinition.json"
+      },
+      {
+        "$ref": "./properties/case.json"
+      },
+      {
+        "$ref": "./properties/stage.json"
       }
     ],
     "properties": {
@@ -1154,6 +1162,12 @@
           },
           {
             "$ref": "./properties/binding/agentDefinition.json"
+          },
+          {
+            "$ref": "./properties/binding/case.json"
+          },
+          {
+            "$ref": "./properties/binding/stage.json"
           }
         ],
         "properties": {
@@ -1188,7 +1202,9 @@
               "bpmn:TimerEventDefinition#property",
               "bpmn:ConditionalEventDefinition#property",
               "bpmn:ConditionalEventDefinition#zeebe:conditionalFilter#property",
-              "zeebe:agentDefinition"
+              "zeebe:agentDefinition",
+              "zeebe:case",
+              "zeebe:stage"
             ]
           },
           "name": {

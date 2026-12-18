@@ -815,6 +815,12 @@
     },
     {
       "$ref": "./template/agentDefinition.json"
+    },
+    {
+      "$ref": "./template/case.json"
+    },
+    {
+      "$ref": "./template/stage.json"
     }
   ]
 }
